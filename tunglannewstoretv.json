@@ -32,6 +32,17 @@
           ]
         },
         {
+          "name": "VOICE AI XIAOZHI",
+          "versionName": "V3.12.26",
+          "type": "Truyền hình trực tuyến",
+          "logo": "https://khoappxiaomi.storetv.workers.dev/logo/ICON.png",
+          "linkDownload": "https://khoappxiaomi.storetv.workers.dev/apk/VOICE_AI.apk",
+          "note": "Truyền hình trực tuyến giọng nói chuẩn mượt, tối ưu riêng cho các dòng TV Xiaomi.",
+          "preview": [
+            "https://khoappxiaomi.storetv.workers.dev/logo/VOICEAI.png"
+          ]
+        },
+        {
           "name": "VTV MITV",
           "versionName": "V4",
           "type": "Truyền hình trực tuyến",
