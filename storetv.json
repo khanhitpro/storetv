@@ -337,6 +337,83 @@
           ]
         },
         {
+          "name": "RỔ PHIM",
+          "versionName": "6T8",
+          "type": "Truyền hình trực tuyến",
+          "logo": "https://khoappxiaomi.storetv.workers.dev/logo/ICON.png",
+          "linkDownload": "https://khoappxiaomi.storetv.workers.dev/apk/ROPHIM6T8.apk",
+          "note": "Tổng hợp các bộ phim hot chiếu rạp và phim truyền hình nhiều tập mới nhất.",
+          "preview": [
+            "https://khoappxiaomi.storetv.workers.dev/logo/COBEPHIM.png"
+          ]
+        },
+        {
+          "name": "SÀI GÒN PHIM",
+          "versionName": "6T8",
+          "type": "Truyền hình trực tuyến",
+          "logo": "https://khoappxiaomi.storetv.workers.dev/logo/ICON.png",
+          "linkDownload": "https://khoappxiaomi.storetv.workers.dev/apk/SAIGONPHIM6T8.apk",
+          "note": "Xem phim online miễn phí tốc độ cao, cập nhật phim mới liên tục mỗi ngày.",
+          "preview": [
+            "https://khoappxiaomi.storetv.workers.dev/logo/SAIGONPHIM.png"
+          ]
+        },
+        {
+          "name": "CHỢ PHIM",
+          "versionName": "9T8",
+          "type": "Truyền hình trực tuyến",
+          "logo": "https://khoappxiaomi.storetv.workers.dev/logo/ICON.png",
+          "linkDownload": "https://github.com/khanhitpro/Xiaomi_TV_App/raw/refs/heads/main/CHOPHIM9T8.apk",
+          "note": "Kho phim giải trí đa dạng thể loại: hành động, tình cảm, viễn tưởng và hoạt hình.",
+          "preview": [
+            "https://khoappxiaomi.storetv.workers.dev/logo/CHOPHIM.png"
+          ]
+        },
+        {
+          "name": "RẠP PHIM",
+          "versionName": "9T8",
+          "type": "Truyền hình trực tuyến",
+          "logo": "https://khoappxiaomi.storetv.workers.dev/logo/ICON.png",
+          "linkDownload": "https://khoappxiaomi.storetv.workers.dev/apk/RAPPHIM9T8.apk",
+          "note": "Trải nghiệm không gian rạp chiếu phim ngay tại nhà với các tựa phim bom tấn.",
+          "preview": [
+            "https://khoappxiaomi.storetv.workers.dev/logo/RAPPHIM.png"
+          ]
+        },
+        {
+          "name": "FILM 4K 1.0",
+          "versionName": "Xiaomi_TV_App",
+          "type": "Truyền hình trực tuyến",
+          "logo": "https://khoappxiaomi.storetv.workers.dev/logo/ICON.png",
+          "linkDownload": "https://khoappxiaomi.storetv.workers.dev/apk/PHIM4KV2.apk",
+          "note": "Trình xem phim chất lượng cao 4K phiên bản đầu tiên với tốc độ nạp dữ liệu nhanh.",
+          "preview": [
+            "https://khoappxiaomi.storetv.workers.dev/logo/PHIM4K.png"
+          ]
+        },
+        {
+          "name": "PHIM 4K 2.7.7",
+          "versionName": "Xiaomi_TV_App",
+          "type": "Truyền hình trực tuyến",
+          "logo": "https://khoappxiaomi.storetv.workers.dev/logo/ICON.png",
+          "linkDownload": "https://khoappxiaomi.storetv.workers.dev/apk/PHIM4K2.7.7.apk",
+          "note": "Xem phim độ nét 4K mượt mà, hỗ trợ tua nhanh và nhớ lịch sử tập đang xem.",
+          "preview": [
+            "https://khoappxiaomi.storetv.workers.dev/logo/PHIM4K.png"
+          ]
+        },
+        {
+          "name": "NVC PHIM",
+          "versionName": "6T8",
+          "type": "Truyền hình trực tuyến",
+          "logo": "https://khoappxiaomi.storetv.workers.dev/logo/ICON.png",
+          "linkDownload": "https://khoappxiaomi.storetv.workers.dev/apk/NVCPHIM9T8.apk",
+          "note": "Xem phim bộ ngắn, phim thuyết minh tiếng Việt dễ nghe với máy chủ ổn định.",
+          "preview": [
+            "https://khoappxiaomi.storetv.workers.dev/logo/NVCPHIM.png"
+          ]
+        },
+        {
           "name": "TIKTOK LITE TV",
           "versionName": "15T8",
           "type": "Giải Trí",
