@@ -2,7 +2,7 @@
   "data": {
     "notification": {
       "title": "THÔNG BÁO",
-      "note": " STOTE TV - CẬP NHẬT 24T11 - 🔥 CUNG CẤP BỘ CÀI TIVI - CÀI GIAO DIỆN MỚI NHẤT - CÀI CÁC APP XEM PHIM - XEM VTV VÀ BÓNG ĐÁ",
+      "note": " STOTE TV - CẬP NHẬT 06T12 - 🔥 CUNG CẤP BỘ CÀI TIVI - CÀI GIAO DIỆN MỚI NHẤT - CÀI CÁC APP XEM PHIM - XEM VTV VÀ BÓNG ĐÁ",
       "photo": "https://github.com/khanhitpro/storetv/releases/download/quangcaostoretv/quangcaomistore.png",
       "buttonText": "TÔI ĐÃ HIỂU",
       "showPopup": true
@@ -800,6 +800,94 @@
           "note": "Cửa hàng ứng dụng tiện ích và giải trí dành cho TV.",
           "preview": [
             "https://khoappxiaomi.storetv.workers.dev/logo/MSTORE.png"
+          ]
+        },
+        {
+          "name": "🎙️ VIETMITV GOOGLE TV",
+          "versionName": "1.0",
+          "type": "Truyền hình trực tuyến",
+          "logo": "https://khoappxiaomi.storetv.workers.dev/logo/ICON.png",
+          "linkDownload": "https://khoappxiaomi.storetv.workers.dev/apk/VIETMITV.apk",
+          "note": "Ứng dụng xem truyền hình trực tuyến hỗ trợ tìm kiếm kênh bằng giọng nói.",
+          "preview": [
+            "https://khoappxiaomi.storetv.workers.dev/logo/VIETMITV.png"
+          ]
+        },
+        {
+          "name": "📡 VAPP TIVI",
+          "versionName": "8.1",
+          "type": "Truyền hình trực tuyến",
+          "logo": "https://khoappxiaomi.storetv.workers.dev/logo/ICON.png",
+          "linkDownload": "https://khoappxiaomi.storetv.workers.dev/apk/VAPPTV.apk",
+          "note": "Xem truyền hình trực tuyến đa kênh miễn phí tốc độ cao.",
+          "preview": [
+            "https://khoappxiaomi.storetv.workers.dev/logo/VAPPTV.png"
+          ]
+        },
+        {
+          "name": "⚠️ PROJECTIVY LAUNCHER",
+          "versionName": "2.0",
+          "type": "Tiện ích",
+          "logo": "https://khoappxiaomi.storetv.workers.dev/logo/ICON.png",
+          "linkDownload": "https://khoappxiaomi.storetv.workers.dev/apk/PROJECTIVY_GOOGLETV.apk",
+          "note": "NGUY HIỂM ! VUI LÒNG KHÔNG CÀI ĐẶT LÊN TIVI KHI KHÔNG CÓ HƯỚNG DẪN CỦA KĨ THUẬT VIÊN.",
+          "preview": [
+            "https://khoappxiaomi.storetv.workers.dev/logo/PROJECTIVY.png"
+          ]
+        },
+        {
+          "name": "⚠️ PROJECTIVY LAUNCHER WIDGET",
+          "versionName": "01T8",
+          "type": "Tiện ích",
+          "logo": "https://khoappxiaomi.storetv.workers.dev/logo/ICON.png",
+          "linkDownload": "https://khoappxiaomi.storetv.workers.dev/apk/PROJECTIVY_WEGET_GOOGLETV.apk",
+          "note": "NGUY HIỂM ! VUI LÒNG KHÔNG CÀI ĐẶT LÊN TIVI KHI KHÔNG CÓ HƯỚNG DẪN CỦA KĨ THUẬT VIÊN.",
+          "preview": [
+            "https://khoappxiaomi.storetv.workers.dev/logo/PROJECTIVY.png"
+          ]
+        },
+        {
+          "name": "🧹 DỌN DẸP GOOGLETV",
+          "versionName": "01T8",
+          "type": "Tiện ích",
+          "logo": "https://khoappxiaomi.storetv.workers.dev/logo/ICON.png",
+          "linkDownload": "https://khoappxiaomi.storetv.workers.dev/apk/DON_DEP.apk",
+          "note": "Công cụ dọn dẹp bộ nhớ đệm (cache), tắt ứng dụng chạy ngầm giúp Google TV mượt mà hơn.",
+          "preview": [
+            "https://khoappxiaomi.storetv.workers.dev/logo/DONDEPTV.png"
+          ]
+        },
+        {
+          "name": "🛡️ CẤP QUYỀN GOOGLETV",
+          "versionName": "01T8",
+          "type": "Tiện ích",
+          "logo": "https://khoappxiaomi.storetv.workers.dev/logo/ICON.png",
+          "linkDownload": "https://khoappxiaomi.storetv.workers.dev/apk/CAPQUYEN_GOOGLETV.apk",
+          "note": "Hỗ trợ mở nhanh và cấp các quyền hệ thống quan trọng cho ứng dụng trên Google TV.",
+          "preview": [
+            "https://khoappxiaomi.storetv.workers.dev/logo/CAPQUYEN.png"
+          ]
+        },
+        {
+          "name": "🎬 HBO MAX GOOGLETV",
+          "versionName": "01T8",
+          "type": "Truyền hình trực tuyến",
+          "logo": "https://khoappxiaomi.storetv.workers.dev/logo/ICON.png",
+          "linkDownload": "https://khoappxiaomi.storetv.workers.dev/apk/HBO_MAX.apk",
+          "note": "Kho phim điện ảnh bom tấn, series độc quyền từ HBO chất lượng cao trên Google TV.",
+          "preview": [
+            "https://khoappxiaomi.storetv.workers.dev/logo/HBOMAX.png"
+          ]
+        },
+        {
+          "name": "🍿 LUBUXU GOOGLETV",
+          "versionName": "01T8",
+          "type": "Giải Trí",
+          "logo": "https://khoappxiaomi.storetv.workers.dev/logo/ICON.png",
+          "linkDownload": "https://khoappxiaomi.storetv.workers.dev/apk/LUBUXU.apk",
+          "note": "Ứng dụng giải trí, xem phim và truyền hình tổng hợp tối ưu giao diện cho Google TV.",
+          "preview": [
+            "https://khoappxiaomi.storetv.workers.dev/logo/LUBUXU.png"
           ]
         },
         {
