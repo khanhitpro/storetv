@@ -2,7 +2,7 @@
   "data": {
     "notification": {
       "title": "THÔNG BÁO",
-      "note": " STOTE TV - CẬP NHẬT 06T12 - 🔥 CUNG CẤP BỘ CÀI TIVI - CÀI GIAO DIỆN MỚI NHẤT - CÀI CÁC APP XEM PHIM - XEM VTV VÀ BÓNG ĐÁ",
+      "note": "STORE TV - CẬP NHẬT 06T12 - 🔥 CUNG CẤP BỘ CÀI TIVI - CÀI GIAO DIỆN MỚI NHẤT - CÀI CÁC APP XEM PHIM - XEM VTV VÀ BÓNG ĐÁ",
       "photo": "https://github.com/khanhitpro/storetv/releases/download/quangcaostoretv/quangcaomistore.png",
       "buttonText": "TÔI ĐÃ HIỂU",
       "showPopup": true
@@ -109,12 +109,12 @@
           ]
         },
         {
-          "name": "OTT TPTV V1",
+          "name": "OTT IPTV V1",
           "versionName": "01T8",
-          "type": "Giải Trí",
+          "type": "Truyền hình trực tuyến",
           "logo": "https://khoappxiaomi.storetv.workers.dev/logo/ICON.png",
           "linkDownload": "https://khoappxiaomi.storetv.workers.dev/apk/OTT_IPTV_V1.apk",
-          "note": "Bộ sưu tập VIDEO 4K trực tuyến cho Projectivy Launcher.",
+          "note": "Trình phát luồng kênh IPTV đa dạng kênh trong nước và quốc tế.",
           "preview": [
             "https://khoappxiaomi.storetv.workers.dev/logo/LOADING.png"
           ]
@@ -122,10 +122,10 @@
         {
           "name": "OTT IPTV V2",
           "versionName": "01T8",
-          "type": "Giải Trí",
+          "type": "Truyền hình trực tuyến",
           "logo": "https://khoappxiaomi.storetv.workers.dev/logo/ICON.png",
           "linkDownload": "https://khoappxiaomi.storetv.workers.dev/apk/OTT_IPTV_V2.apk",
-          "note": "Bộ sưu tập VIDEO 4K trực tuyến cho Projectivy Launcher.",
+          "note": "Trình phát luồng kênh IPTV thế hệ 2 tốc độ cao, chuyển kênh mượt mà.",
           "preview": [
             "https://khoappxiaomi.storetv.workers.dev/logo/LOADING.png"
           ]
@@ -147,7 +147,7 @@
           "type": "Truyền hình trực tuyến",
           "logo": "https://khoappxiaomi.storetv.workers.dev/logo/ICON.png",
           "linkDownload": "https://khoappxiaomi.storetv.workers.dev/apk/DLtivi.apk",
-          "note": "Xem trực tiếp các trận bóng đá hấp dẫn trong nước và quốc tế.",
+          "note": "Xem truyền hình tổng hợp và trực tiếp các trận bóng đá trong nước, quốc tế.",
           "preview": [
             "https://khoappxiaomi.storetv.workers.dev/logo/DLTIVI.png"
           ]
@@ -177,10 +177,10 @@
         {
           "name": "DL STORE",
           "versionName": "Xiaomi_TV_App",
-          "type": "Truyền hình trực tuyến",
+          "type": "Tiện ích",
           "logo": "https://khoappxiaomi.storetv.workers.dev/logo/ICON.png",
           "linkDownload": "https://khoappxiaomi.storetv.workers.dev/apk/DLStore_v16.0.5.apk",
-          "note": "Xem truyền hình tích hợp điều khiển giọng nói tiện lợi.",
+          "note": "Kho ứng dụng và tiện ích giải trí truyền hình dành riêng cho Smart TV.",
           "preview": [
             "https://khoappxiaomi.storetv.workers.dev/logo/DLSTORE.png"
           ]
@@ -372,7 +372,7 @@
         {
           "name": "KHOÁ SETTINGS TV",
           "versionName": "1.0.0",
-          "type": "Truyền hình trực tuyến",
+          "type": "Tiện ích",
           "logo": "https://khoappxiaomi.storetv.workers.dev/logo/ICON.png",
           "linkDownload": "https://khoappxiaomi.storetv.workers.dev/apk/KHOATV.apk",
           "note": "Công cụ khóa cài đặt hệ thống và ứng dụng bằng mã PIN bảo vệ trẻ em, chống tự ý thay đổi cấu hình TV.",
@@ -397,7 +397,7 @@
           "type": "Giải Trí",
           "logo": "https://khoappxiaomi.storetv.workers.dev/logo/ICON.png",
           "linkDownload": "https://khoappxiaomi.storetv.workers.dev/apk/ALLPHIM.apk",
-          "note": "Vị trí chờ cập nhật ứng dụng mới từ máy chủ StoreTV.",
+          "note": "Siêu ứng dụng tổng hợp kho phim chiếu rạp, phim bộ thuyết minh và truyền hình trực tuyến.",
           "preview": [
             "https://khoappxiaomi.storetv.workers.dev/logo/ALLPHIM.png"
           ]
@@ -408,7 +408,7 @@
           "type": "Giải Trí",
           "logo": "https://khoappxiaomi.storetv.workers.dev/logo/ICON.png",
           "linkDownload": "https://khoappxiaomi.storetv.workers.dev/apk/VXMPHIMAI.apk",
-          "note": "Vị trí chờ cập nhật ứng dụng mới từ máy chủ StoreTV.",
+          "note": "Ứng dụng xem phim tích hợp AI tự động tổng hợp nguồn phim tốc độ cao, hình ảnh sắc nét.",
           "preview": [
             "https://khoappxiaomi.storetv.workers.dev/logo/VXMPHIMAI.png"
           ]
@@ -419,7 +419,7 @@
           "type": "Giải Trí",
           "logo": "https://khoappxiaomi.storetv.workers.dev/logo/ICON.png",
           "linkDownload": "https://khoappxiaomi.storetv.workers.dev/apk/COBEPHIM.apk",
-          "note": "Vị trí chờ cập nhật ứng dụng mới từ máy chủ StoreTV.",
+          "note": "Kho phim giải trí đa thể loại tốc độ cao, giao diện trực quan dễ thao tác bằng remote TV.",
           "preview": [
             "https://khoappxiaomi.storetv.workers.dev/logo/COBEPHIM.png"
           ]
@@ -430,7 +430,7 @@
           "type": "Giải Trí",
           "logo": "https://khoappxiaomi.storetv.workers.dev/logo/ICON.png",
           "linkDownload": "https://khoappxiaomi.storetv.workers.dev/apk/MEPHIM.apk",
-          "note": "Vị trí chờ cập nhật ứng dụng mới từ máy chủ StoreTV.",
+          "note": "Ứng dụng xem phim lẻ, phim bộ Hàn Quốc, Trung Quốc và Âu Mỹ cập nhật liên tục mỗi ngày.",
           "preview": [
             "https://khoappxiaomi.storetv.workers.dev/logo/MEPHIM.png"
           ]
@@ -441,7 +441,7 @@
           "type": "Giải Trí",
           "logo": "https://khoappxiaomi.storetv.workers.dev/logo/ICON.png",
           "linkDownload": "https://khoappxiaomi.storetv.workers.dev/apk/ANIBOXPHIM.apk",
-          "note": "Vị trí chờ cập nhật ứng dụng mới từ máy chủ StoreTV.",
+          "note": "Kho phim hoạt hình Anime và phim giải trí chất lượng Full HD dành riêng cho Android TV.",
           "preview": [
             "https://khoappxiaomi.storetv.workers.dev/logo/ANIBOXPHIM.png"
           ]
@@ -452,7 +452,7 @@
           "type": "Giải Trí",
           "logo": "https://khoappxiaomi.storetv.workers.dev/logo/ICON.png",
           "linkDownload": "https://khoappxiaomi.storetv.workers.dev/apk/XIAOPHIM.apk",
-          "note": "Vị trí chờ cập nhật ứng dụng mới từ máy chủ StoreTV.",
+          "note": "Ứng dụng xem phim tối ưu riêng cho các dòng TV Xiaomi, tải nhanh và hỗ trợ tua mượt.",
           "preview": [
             "https://khoappxiaomi.storetv.workers.dev/logo/XIAOPHIM.png"
           ]
@@ -463,7 +463,7 @@
           "type": "Giải Trí",
           "logo": "https://khoappxiaomi.storetv.workers.dev/logo/ICON.png",
           "linkDownload": "https://khoappxiaomi.storetv.workers.dev/apk/VMXPHIMAI1.2.apk",
-          "note": "Vị trí chờ cập nhật ứng dụng mới từ máy chủ StoreTV.",
+          "note": "Phiên bản nâng cấp V1.2 của VMX Phim AI với máy chủ phát ổn định và tìm kiếm phim thông minh.",
           "preview": [
             "https://khoappxiaomi.storetv.workers.dev/logo/VMXPHIMAI.png"
           ]
@@ -482,10 +482,10 @@
         {
           "name": "KARAOKE TV V3",
           "versionName": "3.11.26",
-          "type": "Truyền hình trực tuyến",
+          "type": "Giải Trí",
           "logo": "https://khoappxiaomi.storetv.workers.dev/logo/ICON.png",
           "linkDownload": "https://khoappxiaomi.storetv.workers.dev/apk/KARAOKE_TV_V3.apk",
-          "note": "Ứng dụng xem phim bộ, anime và gameshow châu Á chất lượng cao.",
+          "note": "Ứng dụng hát karaoke trực tuyến thế hệ 3 với kho nhạc beat phong phú, chọn bài bằng điện thoại.",
           "preview": [
             "https://khoappxiaomi.storetv.workers.dev/logo/KARAOKE.png"
           ]
@@ -673,23 +673,23 @@
         {
           "name": "KARAOKE XIAOMI V2",
           "versionName": "1.0",
-          "type": "Truyền hình trực tuyến",
+          "type": "Giải Trí",
           "logo": "https://khoappxiaomi.storetv.workers.dev/logo/ICON.png",
           "linkDownload": "https://khoappxiaomi.storetv.workers.dev/apk/KARAOKE_XIAOMI_V2.apk",
-          "note": "Điều khiển giọng nói TV phiên bản tiêu chuẩn.",
+          "note": "Ứng dụng hát karaoke chuyên dụng thế hệ 2 cho các dòng TV Xiaomi.",
           "preview": [
             "https://khoappxiaomi.storetv.workers.dev/logo/KARAOKE.png"
           ]
         },
         {
-          "name": "DESKTOP SHARE",
+          "name": "SETTINGS ANDROID 11",
           "versionName": "2.0",
           "type": "Tiện ích",
           "logo": "https://khoappxiaomi.storetv.workers.dev/logo/ICON.png",
-          "linkDownload": "https://khoappxiaomi.storetv.workers.dev/apk/SHARE.apk",
-          "note": "Chia sẻ màn hình điện thoại, PC lên  TV nội địa.",
+          "linkDownload": "https://khoappxiaomi.storetv.workers.dev/apk/SETTING_11.apk",
+          "note": "Mở nhanh giao diện Cài đặt gốc chuẩn Android 11 cho TV nội địa.",
           "preview": [
-            "https://khoappxiaomi.storetv.workers.dev/logo/SHARE.png"
+            "https://khoappxiaomi.storetv.workers.dev/logo/SETTINGS11.png"
           ]
         },
         {
@@ -717,7 +717,7 @@
         {
           "name": "WEB BÊN NGA V2",
           "versionName": "Mới Nhất",
-          "type": "Giải Trí",
+          "type": "Tiện ích",
           "logo": "https://khoappxiaomi.storetv.workers.dev/logo/ICON.png",
           "linkDownload": "https://github.com/khanhitpro/mistore/releases/download/mistore/JioSphere.apk",
           "note": "Trình duyệt JioSphere lướt web, xem truyền hình bóng đá quốc tế.",
@@ -728,7 +728,7 @@
         {
           "name": "QUẢN LÝ TẬP TIN",
           "versionName": "3.2.2",
-          "type": "Truyền hình trực tuyến",
+          "type": "Tiện ích",
           "logo": "https://khoappxiaomi.storetv.workers.dev/logo/ICON.png",
           "linkDownload": "https://khoappxiaomi.storetv.workers.dev/apk/FILEV1.apk",
           "note": "Quản lý dữ liệu bộ nhớ trong và đọc ổ USB/thẻ nhớ ngoài.",
@@ -739,7 +739,7 @@
         {
           "name": "QUẢN LÝ FILE MIXP",
           "versionName": "31T7",
-          "type": "Truyền hình trực tuyến",
+          "type": "Tiện ích",
           "logo": "https://khoappxiaomi.storetv.workers.dev/logo/ICON.png",
           "linkDownload": "https://khoappxiaomi.storetv.workers.dev/apk/MIXP.apk",
           "note": "Trình quản lý tệp MiXplorer mạnh mẽ, cài file APK dễ dàng.",
@@ -750,10 +750,10 @@
         {
           "name": "DOWNLOADER TẢI VỀ",
           "versionName": "01T8",
-          "type": "Giải Trí",
+          "type": "Tiện ích",
           "logo": "https://khoappxiaomi.storetv.workers.dev/logo/ICON.png",
           "linkDownload": "https://khoappxiaomi.storetv.workers.dev/apk/DOWLOADER%20MOD.apk",
-          "note": "Bộ sưu tập VIDEO 4K trực tuyến cho Projectivy Launcher.",
+          "note": "Công cụ nhập mã số hoặc đường link để tải và cài đặt trực tiếp file APK về TV.",
           "preview": [
             "https://khoappxiaomi.storetv.workers.dev/logo/LOADING.png"
           ]
@@ -761,10 +761,10 @@
         {
           "name": "IMOU",
           "versionName": "2.0",
-          "type": "Truyền hình trực tuyến",
+          "type": "Tiện ích",
           "logo": "https://khoappxiaomi.storetv.workers.dev/logo/ICON.png",
           "linkDownload": "https://github.com/khanhitpro/Xiaomi_TV_App/raw/refs/heads/main/IMOU.apk",
-          "note": "Công cụ tìm kiếm nội dung bằng giọng nói tiếng Việt.",
+          "note": "Xem trực tiếp camera an ninh IMOU trên màn hình tivi với độ nét cao.",
           "preview": [
             "https://khoappxiaomi.storetv.workers.dev/logo/IMOU.png"
           ]
@@ -772,10 +772,10 @@
         {
           "name": "EZVIZ",
           "versionName": "2.0",
-          "type": "Truyền hình trực tuyến",
+          "type": "Tiện ích",
           "logo": "https://khoappxiaomi.storetv.workers.dev/logo/ICON.png",
           "linkDownload": "https://khoappxiaomi.storetv.workers.dev/apk/ezviz.apk",
-          "note": "Công cụ tìm kiếm nội dung bằng giọng nói tiếng Việt.",
+          "note": "Theo dõi và quản lý hệ thống camera quan sát EZVIZ trực tiếp từ TV.",
           "preview": [
             "https://khoappxiaomi.storetv.workers.dev/logo/EZVIZ.png"
           ]
@@ -783,10 +783,10 @@
         {
           "name": "DMSS",
           "versionName": "29T6",
-          "type": "Truyền hình trực tuyến",
+          "type": "Tiện ích",
           "logo": "https://khoappxiaomi.storetv.workers.dev/logo/ICON.png",
           "linkDownload": "https://github.com/khanhitpro/mistore/releases/download/mistore/DMSS.apk",
-          "note": "Kho ứng dụng chuyên dụng Mi Store phiên bản V1.",
+          "note": "Ứng dụng giám sát hình ảnh từ đầu ghi và camera Dahua trên Android TV.",
           "preview": [
             "https://khoappxiaomi.storetv.workers.dev/logo/DMSS.png"
           ]
@@ -803,7 +803,7 @@
           ]
         },
         {
-          "name": "🎙️ VIETMITV GOOGLE TV",
+          "name": "VIETMITV GOOGLE TV",
           "versionName": "1.0",
           "type": "Truyền hình trực tuyến",
           "logo": "https://khoappxiaomi.storetv.workers.dev/logo/ICON.png",
@@ -814,7 +814,7 @@
           ]
         },
         {
-          "name": "📡 VAPP TIVI",
+          "name": "VAPP TIVI",
           "versionName": "8.1",
           "type": "Truyền hình trực tuyến",
           "logo": "https://khoappxiaomi.storetv.workers.dev/logo/ICON.png",
@@ -825,7 +825,7 @@
           ]
         },
         {
-          "name": "⚠️ PROJECTIVY LAUNCHER",
+          "name": "PROJECTIVY LAUNCHER",
           "versionName": "2.0",
           "type": "Tiện ích",
           "logo": "https://khoappxiaomi.storetv.workers.dev/logo/ICON.png",
@@ -836,7 +836,7 @@
           ]
         },
         {
-          "name": "⚠️ PROJECTIVY LAUNCHER WIDGET",
+          "name": "PROJECTIVY LAUNCHER WIDGET",
           "versionName": "01T8",
           "type": "Tiện ích",
           "logo": "https://khoappxiaomi.storetv.workers.dev/logo/ICON.png",
@@ -847,7 +847,7 @@
           ]
         },
         {
-          "name": "🧹 DỌN DẸP GOOGLETV",
+          "name": "DỌN DẸP GOOGLETV",
           "versionName": "01T8",
           "type": "Tiện ích",
           "logo": "https://khoappxiaomi.storetv.workers.dev/logo/ICON.png",
@@ -858,7 +858,7 @@
           ]
         },
         {
-          "name": "🛡️ CẤP QUYỀN GOOGLETV",
+          "name": "CẤP QUYỀN GOOGLETV",
           "versionName": "01T8",
           "type": "Tiện ích",
           "logo": "https://khoappxiaomi.storetv.workers.dev/logo/ICON.png",
@@ -869,7 +869,7 @@
           ]
         },
         {
-          "name": "🎬 HBO MAX GOOGLETV",
+          "name": "HBO MAX GOOGLETV",
           "versionName": "01T8",
           "type": "Truyền hình trực tuyến",
           "logo": "https://khoappxiaomi.storetv.workers.dev/logo/ICON.png",
@@ -880,7 +880,7 @@
           ]
         },
         {
-          "name": "🍿 LUBUXU GOOGLETV",
+          "name": "LUBUXU GOOGLETV",
           "versionName": "01T8",
           "type": "Giải Trí",
           "logo": "https://khoappxiaomi.storetv.workers.dev/logo/ICON.png",
@@ -893,7 +893,7 @@
         {
           "name": "ALL TẤT CẢ APP",
           "versionName": "8.8.1",
-          "type": "Truyền hình trực tuyến",
+          "type": "Tiện ích",
           "logo": "https://khoappxiaomi.storetv.workers.dev/logo/ICON.png",
           "linkDownload": "https://github.com/dinhkhackhanhdz-blip/XIAOMI/releases/download/khoapp1/allapp.apk",
           "note": "Gói cài đặt kho ứng dụng giải trí tổng hợp nhanh chóng.",
