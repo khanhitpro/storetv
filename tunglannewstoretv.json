@@ -76,6 +76,17 @@
           ]
         },
         {
+          "name": "🖼️ HÌNH NỀN TV V12",
+          "versionName": "06T12",
+          "type": "Giải Trí",
+          "logo": "https://khoappxiaomi.storetv.workers.dev/logo/ICON.png",
+          "linkDownload": "https://khoappxiaomi.storetv.workers.dev/apk/HINH_NEN_TV_V6.12.26.apk",
+          "note": "Kho ảnh nền 4K chất lượng cao cập nhật mới nhất cho giao diện TV.",
+          "preview": [
+            "https://khoappxiaomi.storetv.workers.dev/logo/HINH_NEN_TV_V6.12.26.png"
+          ]
+        },
+        {
           "name": "VTV TV365 3.0",
           "versionName": "Xiaomi_TV_App",
           "type": "Truyền hình trực tuyến",
