@@ -1,38 +1,14 @@
 [
   {
-    "name": "YOUTUBE TV 5",
-    "logo": "https://khoappxiaomi.storetv.workers.dev/logo/YOUTOBE5.png",
-    "note": "Xem YouTube không quảng cáo mượt mà, tương thích hoàn hảo Android 5.1.",
-    "url": "https://khoappxiaomi.storetv.workers.dev/apk/YOUTOBE5.apk"
-  },
-  {
-    "name": "NOTUBE TV",
-    "logo": "https://khoappxiaomi.storetv.workers.dev/logo/NOTUBE.png",
-    "note": "Trình phát video YouTube siêu nhẹ dành cho TV cấu hình thấp.",
-    "url": "https://khoappxiaomi.storetv.workers.dev/apk/NOTUBE.apk"
-  },
-  {
-    "name": "XEM TV 5",
-    "logo": "https://khoappxiaomi.storetv.workers.dev/logo/XEMTV5.png",
-    "note": "Ứng dụng xem truyền hình trực tuyến tốc độ cao tối ưu cho Android 5.",
-    "url": "https://khoappxiaomi.storetv.workers.dev/apk/XEMTV5.apk"
-  },
-  {
     "name": "BÓNG ĐÁ TV",
     "logo": "https://khoappxiaomi.storetv.workers.dev/logo/BONGDA_V7.12.26.png",
-    "note": "Bóng đá gọn nhẹ dành riêng cho Android 5.1.",
+    "note": "Xem bóng đá trực tiếp gọn nhẹ dành riêng cho Android 5.1.",
     "url": "https://khoappxiaomi.storetv.workers.dev/apk/BONNGDA5.apk"
-  },
-  {
-    "name": "HOME_XIAOMI_5_v5.0",
-    "logo": "https://khoappxiaomi.storetv.workers.dev/logo/HOME_XIAOMI_5_v5.0.png",
-    "note": "Giao diện màn hình chính mượt mà, gọn nhẹ dành riêng cho Android 5.1.",
-    "url": "https://khoappxiaomi.storetv.workers.dev/apk/HOME_XIAOMI_5_v5.0.apk"
   },
   {
     "name": "GOOGLE VOICE",
     "logo": "https://khoappxiaomi.storetv.workers.dev/logo/GOOGLE_VOICE.png",
-    "note": "Bàn phím gõ tiếng Việt tối ưu cho điều khiển từ xa trên Android TV 5.1.",
+    "note": "Hỗ trợ tìm kiếm và nhập liệu bằng giọng nói tiếng Việt trên Android TV 5.1.",
     "url": "https://khoappxiaomi.storetv.workers.dev/apk/GOOGLE_VOICE.apk"
   },
   {
@@ -76,5 +52,17 @@
     "logo": "https://khoappxiaomi.storetv.workers.dev/logo/HDMI3.png",
     "note": "Bản cập nhật mới nhất của Kho Ứng Dụng Android TV 5.1.",
     "url": "https://khoappxiaomi.storetv.workers.dev/apk/HDMI3.apk"
+  },
+  {
+    "name": "NOTUBE TV",
+    "logo": "https://khoappxiaomi.storetv.workers.dev/logo/NOTUBE.png",
+    "note": "Trình phát video YouTube siêu nhẹ dành cho TV cấu hình thấp.",
+    "url": "https://khoappxiaomi.storetv.workers.dev/apk/NOTUBE.apk"
+  },
+  {
+    "name": "XEM TV 5",
+    "logo": "https://khoappxiaomi.storetv.workers.dev/logo/XEMTV5.png",
+    "note": "Ứng dụng xem truyền hình trực tuyến tốc độ cao tối ưu cho Android 5.",
+    "url": "https://khoappxiaomi.storetv.workers.dev/apk/XEMTV5.apk"
   }
 ]
