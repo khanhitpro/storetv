@@ -6,6 +6,12 @@
     "url": "https://khoappxiaomi.storetv.workers.dev/apk/BONGDA5.apk"
   },
   {
+    "name": "YOUTUBE TV",
+    "logo": "https://khoappxiaomi.storetv.workers.dev/logo/YOUTUBE_AND5.png",
+    "note": "Trình phát video YouTube siêu nhẹ dành cho TV cấu hình thấp.",
+    "url": "https://khoappxiaomi.storetv.workers.dev/apk/YOUTUBE_AND5.apk"
+  },
+  {
     "name": "GOOGLE VOICE",
     "logo": "https://khoappxiaomi.storetv.workers.dev/logo/GOOGLE_VOICE.png",
     "note": "Hỗ trợ tìm kiếm và nhập liệu bằng giọng nói tiếng Việt trên Android TV 5.1.",
