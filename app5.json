@@ -18,22 +18,10 @@
     "url": "https://khoappxiaomi.storetv.workers.dev/apk/XEMTV5.apk"
   },
   {
-    "name": "HOME_XIAOMI_5_v2.0",
-    "logo": "https://khoappxiaomi.storetv.workers.dev/logo/HOME_XIAOMI_5_v2.0.png",
-    "note": "Giao diện màn hình chính mượt mà, gọn nhẹ dành riêng cho Android 5.1.",
-    "url": "https://khoappxiaomi.storetv.workers.dev/apk/HOME_XIAOMI_5_v2.0.apk"
-  },
-  {
-    "name": "HOME_XIAOMI_5_v3.0",
-    "logo": "https://khoappxiaomi.storetv.workers.dev/logo/HOME_XIAOMI_5_v3.0.png",
-    "note": "Giao diện màn hình chính mượt mà, gọn nhẹ dành riêng cho Android 5.1.",
-    "url": "https://khoappxiaomi.storetv.workers.dev/apk/HOME_XIAOMI_5_v3.0.apk"
-  },
-  {
-    "name": "HOME_XIAOMI_5_v4.0",
-    "logo": "https://khoappxiaomi.storetv.workers.dev/logo/HOME_XIAOMI_5_v4.0.png",
-    "note": "Giao diện màn hình chính mượt mà, gọn nhẹ dành riêng cho Android 5.1.",
-    "url": "https://khoappxiaomi.storetv.workers.dev/apk/HOME_XIAOMI_5_v4.0.apk"
+    "name": "BÓNG ĐÁ TV",
+    "logo": "https://khoappxiaomi.storetv.workers.dev/logo/BONGDA_V7.12.26.png",
+    "note": "Bóng đá gọn nhẹ dành riêng cho Android 5.1.",
+    "url": "https://khoappxiaomi.storetv.workers.dev/apk/BONNGDA5.apk"
   },
   {
     "name": "HOME_XIAOMI_5_v5.0",
