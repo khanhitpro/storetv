@@ -52,6 +52,17 @@
           "preview": [
             "https://khoappxiaomi.storetv.workers.dev/logo/VTVMITV.png"
           ]
+                },
+        {
+          "name": "⚽ BÓNG ĐÁ",
+          "versionName": "07T12",
+          "type": "Truyền hình trực tuyến",
+          "logo": "https://khoappxiaomi.storetv.workers.dev/logo/ICON.png",
+          "linkDownload": "https://khoappxiaomi.storetv.workers.dev/apk/BONGDA_V7.12.26.apk",
+          "note": "Trực tiếp các giải đấu bóng đá thế giới và trong nước có bình luận tiếng Việt.",
+          "preview": [
+            "https://khoappxiaomi.storetv.workers.dev/logo/BONGDA_V7.12.26.png"
+          ]
         },
         {
           "name": "BÓNG ĐÁ GETOUT",
